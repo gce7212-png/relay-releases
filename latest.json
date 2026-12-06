@@ -1,5 +1,5 @@
 {
-  "version": "1.7.0",
-  "url": "https://github.com/gce7212-png/relay-releases/raw/main/Relay-Setup-1.7.0.exe",
-  "notes": "Your name now comes from Settings (no name box on Join); Startup intro always plays"
+  "version": "1.8.0",
+  "url": "https://github.com/gce7212-png/relay-releases/raw/main/Relay-Setup-1.8.0.exe",
+  "notes": "Missing your friend's Unity version? Relay offers to install it, then joins; Re-joining only downloads what changed (and removes deleted files); If the host leaves, someone else becomes host right away; Every open scene syncs, not just one; Big scenes stay smooth; Curves, gradients and big files (up to 1GB) now sync; Scripts with errors wait until they compile before syncing; Work auto-saves if the host disconnects"
 }
