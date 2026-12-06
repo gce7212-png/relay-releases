@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
-  "url": "https://github.com/gce7212-png/relay-releases/raw/main/Relay-Setup-1.1.0.exe",
-  "notes": "Auto-updates, Settings, install Unity editors, session history, error logs, invite links, startup intro."
+  "version": "1.7.0",
+  "url": "https://github.com/gce7212-png/relay-releases/raw/main/Relay-Setup-1.7.0.exe",
+  "notes": "Your name now comes from Settings (no name box on Join); Startup intro always plays"
 }
