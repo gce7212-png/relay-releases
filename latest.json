@@ -1,5 +1,5 @@
 {
-  "version": "1.9.1",
-  "url": "https://github.com/gce7212-png/relay-releases/raw/main/Relay-Setup-1.9.1.exe",
-  "notes": "ProBuilder objects now show up for everyone (their mesh gets rebuilt on each PC); Packages you add mid-session (like ProBuilder) install for your friends too"
+  "version": "1.9.2",
+  "url": "https://github.com/gce7212-png/relay-releases/raw/main/Relay-Setup-1.9.2.exe",
+  "notes": "Fixed Unity script errors after updating (the update now closes Relay fully before installing)"
 }
