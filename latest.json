@@ -1,5 +1,5 @@
 {
-  "version": "1.9.0",
-  "url": "https://github.com/gce7212-png/relay-releases/raw/main/Relay-Setup-1.9.0.exe",
-  "notes": "When someone asks to join, pick Once or Always. Always = they can rejoin that project any time without asking; People with access list in Collab: see who has access and remove them (kicks them if they're in); Opening a shared project starts a session by itself, or joins the one a friend already started; Anyone with access can open it, even when you're offline, and you join them when you open it"
+  "version": "1.9.1",
+  "url": "https://github.com/gce7212-png/relay-releases/raw/main/Relay-Setup-1.9.1.exe",
+  "notes": "ProBuilder objects now show up for everyone (their mesh gets rebuilt on each PC); Packages you add mid-session (like ProBuilder) install for your friends too"
 }
